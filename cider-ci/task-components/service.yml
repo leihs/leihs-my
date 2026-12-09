@@ -18,7 +18,7 @@ scripts:
       mkdir -p $LEIHS_MY_DIR/tmp
       unset PGPORT
       unset PGUSER
-      PGPORT=${PG15PORT} PGUSER=${PG15USER} HTTP_PORT=${LEIHS_MY_HTTP_PORT} \
+      PGPORT=${PG18PORT} PGUSER=${PG18USER} HTTP_PORT=${LEIHS_MY_HTTP_PORT} \
         java \
           -jar target/leihs-my.jar \
           run --pid-file tmp/service.pid
