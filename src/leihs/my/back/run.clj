@@ -2,6 +2,7 @@
   (:require
    [clojure.pprint :refer [pprint]]
    [clojure.tools.cli :as cli]
+   [leihs.core.cli :refer [mask-secrets]]
    [leihs.core.db :as db]
    [leihs.core.http-server :as http-server]
    [leihs.core.shutdown :as shutdown]
@@ -16,7 +17,7 @@
 (defn run [options]
   (catcher/snatch
    {:return-fn (shutdown/run-return-fn options)}
-   (info "Invoking run with options: " options)
+   (info "Invoking run with options: " (mask-secrets options))
    (shutdown/init options)
    (use-sign-in-page-renderer auth-page)
    (let [status (status/init)]
@@ -54,7 +55,7 @@
         pass-on-args (->> [options (rest arguments)]
                           flatten (into []))
         options (merge gopts options)]
-    (info *ns* 'main {'args args 'options options})
+    (info *ns* 'main {'args args 'options (mask-secrets options)})
     (cond
-      (:help options) (println (main-usage summary {:args args :options options}))
+      (:help options) (println (main-usage summary {:args args :options (mask-secrets options)}))
       :else (run options))))
