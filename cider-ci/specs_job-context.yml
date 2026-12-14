@@ -26,6 +26,9 @@ task_defaults:
     LEIHS_MY_HTTP_HOST: localhost
     LEIHS_MY_HTTP_BASE_URL: http://{{LEIHS_MY_HTTP_HOST}}:{{LEIHS_MY_HTTP_PORT}}
     RAILS_ENV: test
+    # this component is also used by other projects (e.g. the integration
+    # tests) where the service default applies: none
+    TOTP_REQUIRED_FOR: admins
   git_options:
     submodules:
       include_match: ^.*$

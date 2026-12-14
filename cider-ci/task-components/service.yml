@@ -20,7 +20,7 @@ scripts:
       unset PGUSER
       PGPORT=${PG18PORT} PGUSER=${PG18USER} HTTP_PORT=${LEIHS_MY_HTTP_PORT} \
         TOTP_SECRET=${TOTP_SECRET:-ci-totp-secret} \
-        TOTP_REQUIRED_FOR=${TOTP_REQUIRED_FOR:-admins} \
+        TOTP_REQUIRED_FOR=${TOTP_REQUIRED_FOR:-none} \
         java \
           -jar target/leihs-my.jar \
           run --pid-file tmp/service.pid
