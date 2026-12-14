@@ -17,6 +17,7 @@ feature "Password, sign-in, sign-out and session " do
       click_on "Login"
       fill_in "password", with: user.password
       click_on "Continue"
+      complete_totp_setup_if_required_for user
       find(".fa-circle-user").click
       expect(page).to have_content user.lastname
     end
@@ -36,6 +37,7 @@ feature "Password, sign-in, sign-out and session " do
       click_on "Login"
       fill_in "password", with: user.password
       click_on "Continue"
+      complete_totp_setup_if_required_for user
       find(".fa-circle-user").click
       expect(page).to have_content user.lastname
       click_on "Logout"
@@ -48,6 +50,7 @@ feature "Password, sign-in, sign-out and session " do
       click_on "Login"
       fill_in "password", with: user.password
       click_on "Continue"
+      complete_totp_setup_if_required_for user
       find(".fa-circle-user").click
       expect(page).to have_content user.lastname
       database[:users].where(id: user.id).update(account_enabled: false)
@@ -62,6 +65,7 @@ feature "Password, sign-in, sign-out and session " do
       click_on "Login"
       fill_in "password", with: user.password
       click_on "Continue"
+      complete_totp_setup_if_required_for user
       find(".fa-circle-user").click
       expect(page).to have_content user.lastname
       database[:users].where(id: user.id).update(password_sign_in_enabled: false)

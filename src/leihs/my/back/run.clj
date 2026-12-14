@@ -7,6 +7,7 @@
    [leihs.core.http-server :as http-server]
    [leihs.core.shutdown :as shutdown]
    [leihs.core.sign-in.back :refer [use-sign-in-page-renderer]]
+   [leihs.core.sign-in.totp :as totp]
    [leihs.core.status :as status]
    [leihs.my.back.html :refer [auth-page]]
    [leihs.my.paths]
@@ -19,6 +20,7 @@
    {:return-fn (shutdown/run-return-fn options)}
    (info "Invoking run with options: " (mask-secrets options))
    (shutdown/init options)
+   (totp/init options)
    (use-sign-in-page-renderer auth-page)
    (let [status (status/init)]
      (db/init options (:health-check-registry status)))
@@ -32,6 +34,7 @@
    [["-h" "--help"]
     shutdown/pid-file-option]
    db/cli-options
+   totp/cli-options
    (http-server/cli-options :default-http-port 3240)))
 
 (defn main-usage [options-summary & more]

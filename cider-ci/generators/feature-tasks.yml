@@ -63,6 +63,41 @@
   environment_variables:
     FEATURE_NAME: "Password, sign-in, sign-out and session  a user with where account_enabled is false 01"
     FEATURE: './spec/features/password_sign-in_sign-out_spec.rb[1:3:1]'
+'./spec/features/password_totp_spec.rb[1:1:1]':
+  name: "Sign in with password and TOTP second factor an admin 01"
+  environment_variables:
+    FEATURE_NAME: "Sign in with password and TOTP second factor an admin 01"
+    FEATURE: './spec/features/password_totp_spec.rb[1:1:1]'
+'./spec/features/password_totp_spec.rb[1:2:1]':
+  name: "Sign in with password and TOTP second factor a system admin 01"
+  environment_variables:
+    FEATURE_NAME: "Sign in with password and TOTP second factor a system admin 01"
+    FEATURE: './spec/features/password_totp_spec.rb[1:2:1]'
+'./spec/features/password_totp_spec.rb[1:3:1]':
+  name: "Sign in with password and TOTP second factor an admin 02"
+  environment_variables:
+    FEATURE_NAME: "Sign in with password and TOTP second factor an admin 02"
+    FEATURE: './spec/features/password_totp_spec.rb[1:3:1]'
+'./spec/features/password_totp_spec.rb[1:3:2]':
+  name: "Sign in with password and TOTP second factor an admin 03"
+  environment_variables:
+    FEATURE_NAME: "Sign in with password and TOTP second factor an admin 03"
+    FEATURE: './spec/features/password_totp_spec.rb[1:3:2]'
+'./spec/features/password_totp_spec.rb[1:3:3]':
+  name: "Sign in with password and TOTP second factor an admin 04"
+  environment_variables:
+    FEATURE_NAME: "Sign in with password and TOTP second factor an admin 04"
+    FEATURE: './spec/features/password_totp_spec.rb[1:3:3]'
+'./spec/features/password_totp_spec.rb[1:3:4]':
+  name: "Sign in with password and TOTP second factor an admin 05"
+  environment_variables:
+    FEATURE_NAME: "Sign in with password and TOTP second factor an admin 05"
+    FEATURE: './spec/features/password_totp_spec.rb[1:3:4]'
+'./spec/features/password_totp_spec.rb[1:4:1]':
+  name: "Sign in with password and TOTP second factor a user without admin rights 01"
+  environment_variables:
+    FEATURE_NAME: "Sign in with password and TOTP second factor a user without admin rights 01"
+    FEATURE: './spec/features/password_totp_spec.rb[1:4:1]'
 './spec/features/super-admin-factory_spec.rb[1:1]':
   name: "SuperAdmin 01"
   environment_variables:

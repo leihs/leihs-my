@@ -14,7 +14,11 @@ export const SignInCard = ({ authFlow, authSystems, messages, locales, csrfToken
   const pwAuth = f.find(authSystems, { type: 'password' })
   const hasFailed = !!userParam && f.some(messages, ({ level }) => level === 'error')
 
-  const step = !userParam || hasFailed ? 1 : 2
+  // set when the password was correct and a TOTP code is required
+  const secondFactor = f.get(authFlow, 'secondFactor')
+  const isTotpSetup = f.get(secondFactor, 'kind') === 'totp_setup'
+
+  const step = secondFactor ? 3 : !userParam || hasFailed ? 1 : 2
 
   const firstStep = step === 1 && (
     <F>
@@ -156,11 +160,69 @@ export const SignInCard = ({ authFlow, authSystems, messages, locales, csrfToken
     </F>
   )
 
+  const thirdStep = step === 3 && (
+    <form className="ui-form-signin ui-form-signin-totp" method={authFlow.form.method} action={authFlow.form.action}>
+      <CsrfTokenField {...csrfToken} />
+      <input type="hidden" name="user" value={userParam || ''} />
+      <input type="hidden" name="token" value={secondFactor.token} />
+      {returnTo && <input type="hidden" name="return-to" value={returnTo} />}
+
+      <h2 className="h5 mb-3 font-weight-normal">
+        {t(isTotpSetup ? 'sign_in_totp_setup_title' : 'sign_in_totp_title')}
+      </h2>
+
+      {isTotpSetup && (
+        <F>
+          <p>{t('sign_in_totp_setup_instructions')}</p>
+          <p className="text-center">
+            <img
+              className="totp-qr-code d-block mx-auto"
+              src={secondFactor.qrCode}
+              width="200"
+              height="200"
+              alt={t('sign_in_totp_setup_qr_code_alt')}
+            />
+          </p>
+          <p>
+            <strong className="d-block mb-1">{t('sign_in_totp_setup_secret_label')}</strong>
+            <code className="totp-secret">
+              {f.join(
+                f.map(f.chunk(secondFactor.secret, 4), c => c.join('')),
+                ' '
+              )}
+            </code>
+          </p>
+        </F>
+      )}
+
+      <label htmlFor={'inputTotpCode'} className="sr-only">
+        {t('sign_in_totp_code_label')}
+      </label>
+      <input
+        id={'inputTotpCode'}
+        name="code"
+        className="form-control"
+        placeholder={t('sign_in_totp_code_label')}
+        required
+        autoFocus
+        autoComplete="one-time-code"
+        inputMode="numeric"
+        autoCapitalize="off"
+        autoCorrect="off"
+      />
+
+      <button className="btn btn-success btn-block mt-3" type="submit">
+        {t(isTotpSetup ? 'sign_in_totp_setup_btn_submit' : 'sign_in_totp_btn_submit')}
+      </button>
+    </form>
+  )
+
   return (
     <Card title={authFlow.title}>
       <FlashMessages messages={messages} className="rounded" messageClasses="h5 rounded" />
       {firstStep}
       {secondStep}
+      {thirdStep}
     </Card>
   )
 }

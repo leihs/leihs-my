@@ -13,6 +13,7 @@ module Helpers
         fill_in "password", with: user.password
         click_button
       end
+      complete_totp_setup_if_required_for user
 
       visit "/my/auth-info"
       expect(page).to have_content user.email

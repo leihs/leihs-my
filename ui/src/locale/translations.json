@@ -118,6 +118,90 @@
     "es": "¡No es posible iniciar sesión con esta cuenta de usuario!  \nPor favor, compruebe su dirección de correo electrónico o nombre de usuario. Póngase en contacto con el soporte de leihs si el problema persiste.",
     "gsw": "Aamälde mit däm Benutzerkonto nöd mögli!  \nBitte prüefet Sie Ihri E-Mail-Adrässe oder dä Benutzername. Kontaktieret Sie dä leihs-Support, wänn s'Problem wiiter beschtaat."
   },
+  "sign_in_totp_title": {
+    "de": "Bestätigungscode",
+    "en": "Verification code",
+    "fr": "Code de vérification",
+    "es": "Código de verificación",
+    "gsw": "Beschtätigungscode"
+  },
+  "sign_in_totp_code_label": {
+    "de": "6-stelliger Code aus der Authenticator-App",
+    "en": "6-digit code from the authenticator app",
+    "fr": "Code à 6 chiffres de l'application d'authentification",
+    "es": "Código de 6 dígitos de la aplicación de autenticación",
+    "gsw": "6-schtellige Code us de Authenticator-App"
+  },
+  "sign_in_totp_btn_submit": {
+    "de": "Bestätigen",
+    "en": "Confirm",
+    "fr": "Confirmer",
+    "es": "Confirmar",
+    "gsw": "Beschtätige"
+  },
+  "sign_in_totp_setup_title": {
+    "de": "Zweiten Faktor einrichten",
+    "en": "Set up second factor",
+    "fr": "Configurer le second facteur",
+    "es": "Configurar el segundo factor",
+    "gsw": "Zweite Faktor iirichte"
+  },
+  "sign_in_totp_setup_instructions": {
+    "de": "Für Ihr Konto ist ein zweiter Faktor erforderlich. Scannen Sie den QR-Code mit einer Authenticator-App (z. B. Microsoft Authenticator, Google Authenticator) oder geben Sie den Schlüssel manuell ein. Bestätigen Sie anschliessend mit dem angezeigten Code.",
+    "en": "Your account requires a second factor. Scan the QR code with an authenticator app (e.g. Microsoft Authenticator, Google Authenticator) or enter the key manually. Then confirm with the code it shows.",
+    "fr": "Votre compte nécessite un second facteur. Scannez le code QR avec une application d'authentification (p. ex. Microsoft Authenticator, Google Authenticator) ou saisissez la clé manuellement. Confirmez ensuite avec le code affiché.",
+    "es": "Su cuenta requiere un segundo factor. Escanee el código QR con una aplicación de autenticación (p. ej. Microsoft Authenticator, Google Authenticator) o introduzca la clave manualmente. Confirme después con el código que se muestra.",
+    "gsw": "Für Ires Konto bruucht es en zweite Faktor. Scanned Si de QR-Code mit enere Authenticator-App (z. B. Microsoft Authenticator, Google Authenticator) oder gänd Si de Schlüssel vo Hand ii. Beschtätiged Si nachher mit em aazeigte Code."
+  },
+  "sign_in_totp_setup_qr_code_alt": {
+    "de": "QR-Code für die Authenticator-App",
+    "en": "QR code for the authenticator app",
+    "fr": "Code QR pour l'application d'authentification",
+    "es": "Código QR para la aplicación de autenticación",
+    "gsw": "QR-Code für d Authenticator-App"
+  },
+  "sign_in_totp_setup_secret_label": {
+    "de": "Schlüssel für die manuelle Eingabe",
+    "en": "Key for manual entry",
+    "fr": "Clé pour la saisie manuelle",
+    "es": "Clave para la introducción manual",
+    "gsw": "Schlüssel für d Iigab vo Hand"
+  },
+  "sign_in_totp_setup_btn_submit": {
+    "de": "Einrichten und anmelden",
+    "en": "Set up and log in",
+    "fr": "Configurer et se connecter",
+    "es": "Configurar e iniciar sesión",
+    "gsw": "Iirichte und iilogge"
+  },
+  "sign_in_totp_code_mismatch_flash_message": {
+    "de": "Falscher Code, bitte erneut versuchen",
+    "en": "Wrong code, please try again",
+    "fr": "Code incorrect, veuillez réessayer",
+    "es": "Código incorrecto, inténtelo de nuevo",
+    "gsw": "Falsche Code, bitte nomol probiere"
+  },
+  "sign_in_totp_locked_flash_message": {
+    "de": "Zu viele falsche Codes. Bitte in 15 Minuten erneut versuchen.",
+    "en": "Too many wrong codes. Please try again in 15 minutes.",
+    "fr": "Trop de codes incorrects. Veuillez réessayer dans 15 minutes.",
+    "es": "Demasiados códigos incorrectos. Inténtelo de nuevo en 15 minutos.",
+    "gsw": "Z vill falschi Codes. Bitte i 15 Minute nomol probiere."
+  },
+  "sign_in_totp_expired_flash_message": {
+    "de": "Die Anmeldung ist abgelaufen, bitte neu anmelden",
+    "en": "The sign-in has expired, please sign in again",
+    "fr": "La connexion a expiré, veuillez vous reconnecter",
+    "es": "El inicio de sesión ha caducado, inicie sesión de nuevo",
+    "gsw": "D Aamäldig isch abgloffe, bitte nomol aamälde"
+  },
+  "sign_in_totp_unreadable_flash_message": {
+    "de": "Der zweite Faktor kann nicht gelesen werden, bitte den Support kontaktieren",
+    "en": "The second factor is unreadable, please contact support",
+    "fr": "Le second facteur est illisible, veuillez contacter le support",
+    "es": "El segundo factor no se puede leer, póngase en contacto con el soporte",
+    "gsw": "De zweit Faktor cha nöd gläse werde, bitte de Support kontaktiere"
+  },
   "password_create_button_text": {
     "de": "Passwort erstellen",
     "en": "Create password",
