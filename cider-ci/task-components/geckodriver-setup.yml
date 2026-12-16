@@ -3,10 +3,10 @@ traits:
 
 scripts:
 
-  my-firefox-asdf-install:
-    exclusive_executor_resource: asdf-firefox
+  my-geckodriver-setup:
+    exclusive_executor_resource: geckodriver-setup
     body: |
       #!/usr/bin/env bash
       set -euo pipefail
       cd $LEIHS_MY_DIR
-      ./bin/env/firefox-setup
+      ./bin/env/geckodriver-setup

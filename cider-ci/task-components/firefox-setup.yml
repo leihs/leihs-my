@@ -3,10 +3,10 @@ traits:
 
 scripts:
 
-  my-nodejs-asdf-install:
-    exclusive_executor_resource: asdf-nodejs
+  my-firefox-setup:
+    exclusive_executor_resource: firefox-setup
     body: |
       #!/usr/bin/env bash
       set -euo pipefail
       cd $LEIHS_MY_DIR
-      ./bin/env/nodejs-setup
+      ./bin/env/firefox-setup

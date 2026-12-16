@@ -3,10 +3,10 @@ traits:
 
 scripts:
 
-  my-geckdriver-asdf-install:
-    exclusive_executor_resource: asdf-geckodriver
+  my-nodejs-setup:
+    exclusive_executor_resource: nodejs-setup
     body: |
       #!/usr/bin/env bash
       set -euo pipefail
       cd $LEIHS_MY_DIR
-      ./bin/env/geckodriver-setup
+      ./bin/env/nodejs-setup
