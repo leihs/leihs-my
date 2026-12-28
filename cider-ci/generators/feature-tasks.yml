@@ -8,15 +8,20 @@
   environment_variables:
     FEATURE_NAME: "Sign in via an external authentication system 02"
     FEATURE: './spec/features/external-authentication-system_sign-in_spec.rb[1:2]'
-'./spec/features/external-authentication-system_sign-up_spec.rb[1:1]':
+'./spec/features/external-authentication-system_sign-in_spec.rb[1:3]':
   name: "Sign in via an external authentication system 03"
   environment_variables:
     FEATURE_NAME: "Sign in via an external authentication system 03"
-    FEATURE: './spec/features/external-authentication-system_sign-up_spec.rb[1:1]'
-'./spec/features/external-authentication-system_sign-up_spec.rb[1:2]':
+    FEATURE: './spec/features/external-authentication-system_sign-in_spec.rb[1:3]'
+'./spec/features/external-authentication-system_sign-up_spec.rb[1:1]':
   name: "Sign in via an external authentication system 04"
   environment_variables:
     FEATURE_NAME: "Sign in via an external authentication system 04"
+    FEATURE: './spec/features/external-authentication-system_sign-up_spec.rb[1:1]'
+'./spec/features/external-authentication-system_sign-up_spec.rb[1:2]':
+  name: "Sign in via an external authentication system 05"
+  environment_variables:
+    FEATURE_NAME: "Sign in via an external authentication system 05"
     FEATURE: './spec/features/external-authentication-system_sign-up_spec.rb[1:2]'
 './spec/features/external-authentication-system_sso_spec.rb[1:1]':
   name: "SSO Sign-in and out via an external authentication system 01"
