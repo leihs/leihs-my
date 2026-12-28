@@ -6,6 +6,7 @@
    [leihs.core.auth.session]
    [leihs.core.db :as db]
    [leihs.core.http-cache-buster2 :as cache-buster :refer [wrap-resource]]
+   [leihs.core.instance-banner :as instance-banner]
    [leihs.core.locale :as locale]
    [leihs.core.ring-audits :as ring-audits]
    [leihs.core.ring-exception :as ring-exception]
@@ -78,6 +79,7 @@
    (auth/wrap-authenticate {:enable-auth-header-prefix-basic false})
    ring.middleware.cookies/wrap-cookies
    routing/wrap-empty
+   instance-banner/wrap
    settings/wrap
    db/wrap-tx
    (status/wrap (path :status))
