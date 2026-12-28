@@ -42,4 +42,29 @@ feature "Sign in via an external authentication system", type: :feature do
     visit "/my/auth-info"
     expect(page).to have_content "unknown@example.com"
   end
+
+  # The sign-in page carries its props, among them the authentication systems,
+  # in the HTML; nobody is signed in here, so nothing but the few attributes
+  # needed to render the page may be in there, in particular not the keys.
+  scenario "the sign-in page does not expose the keys of a sign-up system" do
+    resp = Faraday.new(url: http_base_url, headers: {accept: "text/html"})
+      .get("/sign-in", {user: "unknown@example.com"})
+    expect(resp.status).to be == 200
+
+    encoded_props = Nokogiri::HTML(resp.body).at_css("body")["data-page-props"]
+    props = JSON.parse(CGI.unescape(encoded_props))
+    auth_system = props["authSystems"].find { |as| as["id"] == "test" }
+    expect(auth_system).to be_present
+    expect(auth_system.keys).to match_array(
+      %w[id type name description external_sign_in_url]
+    )
+
+    stored = database[:authentication_systems].where(id: "test").first
+    [:internal_private_key, :internal_public_key, :external_public_key].each do |key|
+      expect(stored[key]).to be_present
+      [resp.body, CGI.unescape(resp.body)].each do |text|
+        expect(text).not_to include stored[key].lines[1].strip
+      end
+    end
+  end
 end
