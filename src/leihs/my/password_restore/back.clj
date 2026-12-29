@@ -10,6 +10,8 @@
    [leihs.core.random :refer [base32-crockford-rand-str]]
    [leihs.core.release :as release]
    [leihs.core.remote-navbar.shared :refer [navbar-props]]
+   [leihs.core.routing.back :refer [string-param]]
+   [leihs.core.sign-in-sign-out.shared :refer [assert-unique-id!]]
    [leihs.my.back.html :refer [auth-page]]
    [leihs.my.paths :refer [path]]
    [leihs.my.user.shared :refer [set-password]]
@@ -50,11 +52,11 @@
       (->> (jdbc/execute! tx))))
 
 (defn insert-into-user-password-resets
-  [token {user-id :id} {{user-param :user} :params tx :tx}]
+  [token {user-id :id} {tx :tx :as request}]
   (-> (sql/insert-into :user_password_resets)
       (sql/values [{:user_id [:cast user-id :uuid],
                     :token token,
-                    :used_user_param user-param,
+                    :used_user_param (string-param request :user),
                     :valid_until [:+ [:now] [:interval "1 hour"]]}])
       sql-format
       (->> (jdbc/execute! tx))))
@@ -75,6 +77,7 @@
     (merge {:footer {:appVersion release/version}} <>)))
 
 (defn user-with-unique-id [tx user-unique-id]
+  (assert-unique-id! user-unique-id)
   (-> (sql/select :*)
       (sql/from :users)
       (sql/where [:or [:= :users.org_id user-unique-id]
@@ -85,9 +88,7 @@
 
 (defn forgot-get
   [request]
-  (let [user-param (-> request
-                       :params
-                       :user)
+  (let [user-param (string-param request :user)
         tx (:tx request)
         user (user-with-unique-id tx user-param)]
     (cond
@@ -118,8 +119,9 @@
                  (merge {:userParam user-param})
                  auth-page)})))
 
-(defn forgot-post [{{user-param :user} :params tx :tx :as request}]
-  (let [user (user-with-unique-id tx user-param)
+(defn forgot-post [{tx :tx :as request}]
+  (let [user-param (string-param request :user)
+        user (user-with-unique-id tx user-param)
         token (make-token 20)]
     (if user
       (do (insert-into-user-password-resets token user request)
@@ -145,9 +147,7 @@
 
 (defn reset-get
   [request]
-  (let [token-param (-> request
-                        :params
-                        :token)
+  (let [token-param (string-param request :token)
         tx (:tx request)
         user-password-reset (some->> token-param
                                      (get-from-user-password-resets tx))]
@@ -177,15 +177,13 @@
 (defn reset-post
   [request]
   (let [tx (:tx request)
-        token (-> request
-                  :params
-                  :token)
-        password (-> request
-                     :params
-                     :newPassword)
-        password-reset (get-from-user-password-resets tx token)
-        user (get-user-with-token tx token)]
+        token (string-param request :token)
+        password (string-param request :newPassword)
+        password-reset (some->> token (get-from-user-password-resets tx))
+        user (some->> token (get-user-with-token tx))]
     (-> (cond
+          (not password) {:status 422,
+                          :body "the new password is missing"}
           (not password-reset) {:status 404,
                                 :body "password reset for the token not found"}
           (tick/> (tick/now) (:valid_until password-reset))

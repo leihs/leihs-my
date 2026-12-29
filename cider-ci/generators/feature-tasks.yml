@@ -113,3 +113,173 @@
   environment_variables:
     FEATURE_NAME: "SuperAdmin 01"
     FEATURE: './spec/features/super-admin-factory_spec.rb[1:1]'
+'./spec/features/text_parameters_spec.rb[1:1:1]':
+  name: "Text parameters of sign-in, language and password reset odd values 01"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 01"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:1]'
+'./spec/features/text_parameters_spec.rb[1:1:2]':
+  name: "Text parameters of sign-in, language and password reset odd values 02"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 02"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:2]'
+'./spec/features/text_parameters_spec.rb[1:1:3]':
+  name: "Text parameters of sign-in, language and password reset odd values 03"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 03"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:3]'
+'./spec/features/text_parameters_spec.rb[1:1:4]':
+  name: "Text parameters of sign-in, language and password reset odd values 04"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 04"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:4]'
+'./spec/features/text_parameters_spec.rb[1:1:5]':
+  name: "Text parameters of sign-in, language and password reset odd values 05"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 05"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:5]'
+'./spec/features/text_parameters_spec.rb[1:1:6]':
+  name: "Text parameters of sign-in, language and password reset odd values 06"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 06"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:6]'
+'./spec/features/text_parameters_spec.rb[1:1:7]':
+  name: "Text parameters of sign-in, language and password reset odd values 07"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 07"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:7]'
+'./spec/features/text_parameters_spec.rb[1:1:8]':
+  name: "Text parameters of sign-in, language and password reset odd values 08"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 08"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:8]'
+'./spec/features/text_parameters_spec.rb[1:1:9]':
+  name: "Text parameters of sign-in, language and password reset odd values 09"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 09"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:9]'
+'./spec/features/text_parameters_spec.rb[1:1:10]':
+  name: "Text parameters of sign-in, language and password reset odd values 10"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 10"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:10]'
+'./spec/features/text_parameters_spec.rb[1:1:11]':
+  name: "Text parameters of sign-in, language and password reset odd values 11"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 11"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:11]'
+'./spec/features/text_parameters_spec.rb[1:1:12]':
+  name: "Text parameters of sign-in, language and password reset odd values 12"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 12"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:12]'
+'./spec/features/text_parameters_spec.rb[1:1:13]':
+  name: "Text parameters of sign-in, language and password reset odd values 13"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 13"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:13]'
+'./spec/features/text_parameters_spec.rb[1:1:14]':
+  name: "Text parameters of sign-in, language and password reset odd values 14"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 14"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:14]'
+'./spec/features/text_parameters_spec.rb[1:1:15]':
+  name: "Text parameters of sign-in, language and password reset odd values 15"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 15"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:15]'
+'./spec/features/text_parameters_spec.rb[1:1:16]':
+  name: "Text parameters of sign-in, language and password reset odd values 16"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 16"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:16]'
+'./spec/features/text_parameters_spec.rb[1:1:17]':
+  name: "Text parameters of sign-in, language and password reset odd values 17"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 17"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:17]'
+'./spec/features/text_parameters_spec.rb[1:1:18]':
+  name: "Text parameters of sign-in, language and password reset odd values 18"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 18"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:18]'
+'./spec/features/text_parameters_spec.rb[1:1:19]':
+  name: "Text parameters of sign-in, language and password reset odd values 19"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 19"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:19]'
+'./spec/features/text_parameters_spec.rb[1:1:20]':
+  name: "Text parameters of sign-in, language and password reset odd values 20"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 20"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:20]'
+'./spec/features/text_parameters_spec.rb[1:1:21]':
+  name: "Text parameters of sign-in, language and password reset odd values 21"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 21"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:21]'
+'./spec/features/text_parameters_spec.rb[1:1:22]':
+  name: "Text parameters of sign-in, language and password reset odd values 22"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 22"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:22]'
+'./spec/features/text_parameters_spec.rb[1:1:23]':
+  name: "Text parameters of sign-in, language and password reset odd values 23"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 23"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:23]'
+'./spec/features/text_parameters_spec.rb[1:1:24]':
+  name: "Text parameters of sign-in, language and password reset odd values 24"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 24"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:24]'
+'./spec/features/text_parameters_spec.rb[1:1:25]':
+  name: "Text parameters of sign-in, language and password reset odd values 25"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset odd values 25"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:1:25]'
+'./spec/features/text_parameters_spec.rb[1:2:1]':
+  name: "Text parameters of sign-in, language and password reset the language switch 01"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset the language switch 01"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:2:1]'
+'./spec/features/text_parameters_spec.rb[1:2:2]':
+  name: "Text parameters of sign-in, language and password reset the language switch 02"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset the language switch 02"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:2:2]'
+'./spec/features/text_parameters_spec.rb[1:3:1]':
+  name: "Text parameters of sign-in, language and password reset values which look like JSON but are text 01"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset values which look like JSON but are text 01"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:3:1]'
+'./spec/features/text_parameters_spec.rb[1:3:2]':
+  name: "Text parameters of sign-in, language and password reset values which look like JSON but are text 02"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset values which look like JSON but are text 02"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:3:2]'
+'./spec/features/text_parameters_spec.rb[1:4:1]':
+  name: "Text parameters of sign-in, language and password reset the steps of the sign-in 01"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset the steps of the sign-in 01"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:4:1]'
+'./spec/features/text_parameters_spec.rb[1:4:2]':
+  name: "Text parameters of sign-in, language and password reset the steps of the sign-in 02"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset the steps of the sign-in 02"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:4:2]'
+'./spec/features/text_parameters_spec.rb[1:5:1]':
+  name: "Text parameters of sign-in, language and password reset the password reset 01"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset the password reset 01"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:5:1]'
+'./spec/features/text_parameters_spec.rb[1:5:2]':
+  name: "Text parameters of sign-in, language and password reset the password reset 02"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset the password reset 02"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:5:2]'
+'./spec/features/text_parameters_spec.rb[1:5:3]':
+  name: "Text parameters of sign-in, language and password reset the password reset 03"
+  environment_variables:
+    FEATURE_NAME: "Text parameters of sign-in, language and password reset the password reset 03"
+    FEATURE: './spec/features/text_parameters_spec.rb[1:5:3]'
